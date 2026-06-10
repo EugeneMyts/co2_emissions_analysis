@@ -1,0 +1,7 @@
+__pycache__/
+.matplotlib/
+tables/*.csv
+data/owid-co2-data.csv
+figures/*.png
+figures/*.html
+.DS_Store
